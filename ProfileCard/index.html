@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-top: -60px;
+      border: 5px solid white;
+      object-fit: cover;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px 0;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+      margin: 0 20px 10px 20px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      padding: 10px 0 20px 0;
+      gap: 15px;
+    }
+
+    .socials a {
+      text-decoration: none;
+      color: white;
+      padding: 10px;
+      border-radius: 50%;
+      background-color: #333;
+      transition: background 0.3s;
+    }
+
+    .socials a:hover {
+      background-color: #007bff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img class="avatar" src="https://via.placeholder.com/120" alt="Avatar">
+    <h2>Jane Doe</h2>
+    <p>Front-End Developer passionate about building interactive and user-friendly web applications.</p>
+    <div class="socials">
+      <a href="#">F</a>
+      <a href="#">T</a>
+      <a href="#">L</a>
+    </div>
+  </div>
+
+</body>
+</html>
